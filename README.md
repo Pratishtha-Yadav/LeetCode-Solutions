@@ -11,8 +11,13 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->
