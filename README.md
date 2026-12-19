@@ -7,6 +7,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -20,6 +21,7 @@ My LeetCode DSA
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -35,4 +37,8 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 <!---LeetCode Topics End-->
