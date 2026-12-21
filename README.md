@@ -8,10 +8,12 @@ My LeetCode DSA
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Longest Common Subsequence
