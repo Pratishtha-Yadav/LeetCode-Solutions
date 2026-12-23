@@ -6,6 +6,7 @@ My LeetCode DSA
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -49,6 +50,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Stack
