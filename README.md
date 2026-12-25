@@ -92,6 +92,7 @@ My LeetCode DSA
 | ------- | ------- |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,4 +101,16 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
