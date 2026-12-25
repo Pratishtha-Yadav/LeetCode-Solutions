@@ -54,6 +54,7 @@ My LeetCode DSA
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -69,6 +70,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -103,6 +105,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -120,4 +123,5 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 <!---LeetCode Topics End-->
