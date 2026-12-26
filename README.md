@@ -34,6 +34,7 @@ My LeetCode DSA
 | [2104-sum-of-subarray-ranges](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -74,6 +75,7 @@ My LeetCode DSA
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +85,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,4 +127,8 @@ My LeetCode DSA
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
