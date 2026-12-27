@@ -12,6 +12,7 @@ My LeetCode DSA
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,6 +101,7 @@ My LeetCode DSA
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -131,4 +133,5 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
