@@ -37,6 +37,7 @@ My LeetCode DSA
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +46,7 @@ My LeetCode DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Li Chao Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
