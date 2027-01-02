@@ -8,6 +8,7 @@ My LeetCode DSA
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -80,6 +81,7 @@ My LeetCode DSA
 | [0141-linked-list-cycle](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0202-happy-number](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/0202-happy-number/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pratishtha-Yadav/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
